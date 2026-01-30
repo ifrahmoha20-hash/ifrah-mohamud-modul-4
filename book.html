@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="book a room at sunshine hotel.">
+    <title>Sunshine hotel-book</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+     <header>
+        <div class="header">
+        <img class="header-logo" src="header-logo.png" alt="hotel logo" >
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">welcome</a>
+        <a href="book.html">book</a>
+        <a href="find-us.html">find us</a>
+        <a href="contact.html">contact</a>
+    </nav>
+    <section id="book-form">
+        
+
+            <div class="container">
+                 <h1>Book here</h1>
+                    <form>
+                            <p>Fill in your information</p>
+
+                            <div class="form-group">
+                            <label for="username">first name:</label>
+                            <input type="text" required id="username" name="username">
+                            </div>
+                            <div class="form-group">
+                            <label for="lastname">last name:</label>
+                            <input type="text" id="lastname" name="lastname">
+                            </div>
+                        <div class="form-group">
+                            <label for="email">email:</label>
+                            <input type="email" id="email" name="email" placeholder="your-epost@exempel.com" required>
+                         </div>
+                            <div class="form-group">
+                            <label for="mobile">Mobile:</label>
+                            <input type="tel" id="mobile" name="mobile">
+                            </div>
+                            <div class="form-group">
+                            <label for="arrival">Arrival</label>
+                            <input type="date" id="arrival" name="arrival">
+                            </div>
+                            <div class="form-group">
+                            <label for="departure">Departure</label>
+                            <input type="date" id="departure" name="departure">
+                            </div>
+                        <div class="form-group">
+                            <label for="adults"> number of adults</label>
+                            <select id="adults" name="adults">
+                                <option value="one">1</option>
+                                <option value="two">2</option>
+                                <option value="thre">3</option>
+                            </select>
+                            </div>
+                            <div class="form-group">
+                            <label for="kids">kids</label>
+                            <select id="kids" name="kids">
+                                <option value="one">1</option>
+                                <option value="two">2</option>
+                                <option value="thre">3</option>
+                            </select>
+                            </div>
+                        <button class="bokaKnapp" type="button" id="bokaKnapp" onclick="bokaRum()">Book a room</button>
+                        <p id="Bokad" class="booking-message"></p> 
+                    
+                    </form>
+            </div>
+        </section>
+    <footer>
+       <p> Hotel sunshine|storgatan 1| 123 45 stockholm |</p>
+    </footer>
+
+
+
+  <script>
+    function bokaRum() {
+      document.getElementById('Bokad').innerText = 'thank you for booking! we will contact you soon.';
+    }
+  </script>
+</body>
+</html>
